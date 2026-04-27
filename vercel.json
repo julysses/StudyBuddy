@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "api/generate-kit.js": { "maxDuration": 60 },
+    "api/detect-units.js": { "maxDuration": 60 },
+    "api/generate-audio.js": { "maxDuration": 60 },
+    "api/transcribe.js": { "maxDuration": 60 },
+    "api/coach-check-in.js": { "maxDuration": 30 },
+    "api/weekly-reset.js": { "maxDuration": 30 }
+  },
+  "rewrites": [
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
